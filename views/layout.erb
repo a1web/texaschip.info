@@ -1,0 +1,40 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>	
+		<title><%= @page_title %></title>
+		<meta name="description" content="<%= @city[:name] + " " unless @city == nil %><%= @county[:name] + " County " unless @county == nil %>Texas Health Insurance Info - Offering affordable insurance resources for <%= @city[:name] + " " unless @city == nil %>Texas children and the entire family." />
+		<meta name="keywords" content="texas health insurance,texas chip,chip,chip insurance,chip for kids,medicaid,texas health plan,texas health coverage,texas health insurance quote,child health insurance,medical insurance,low-cost insurance,medicaid,coalition,organization,health programs,child medicaid" />
+		<meta name="author" content="Stan Carver II,Chris Gibson" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<meta name="y_key" content="351da6be4638721c" />
+        <meta name="verify-v1" content="4qG8CZfqNOCPk6szBEUzJIKCHmOFHkPco3esfK3bsDA=" />
+		<link href="/assets/css/texaschip.css" media="screen" rel="Stylesheet" type="text/css" />
+		<link rel="shortcut icon" href="http://www.texaschip.info/favicon.ico" />
+	</head>
+	<body>
+		<div id="wrapper">
+			<div id="header">
+				<ul>
+					<li id="col1">
+						<a href="http://www.texaschip.info/" title="Texas Health Insurance Online">
+							<img alt="Health Insurance for Texas" id="statelogo" src="/assets/img/texas.png" />
+						</a>
+					</li>
+					<li id="col2">
+						<p>Texas Health Insurance</p>
+						<h1>Affordable Health Insurance for <%= @city[:name] unless @city == nil %><%= @county[:name] + " County " unless @county == nil %> Texans</h1>
+					</li>
+					<li id="col3">
+						<img alt="Member of the Hometown Quotes Network" id="insurancelogo" src="/assets/img/hometown-quotes-network.png" />
+					</li>
+				</ul>
+			</div>
+<%= yield %>
+			<div id="footer">
+				<hr />
+				<p>&copy; 2007-2009 <a href="http://www.texaschip.info/" title="Free health insurance quotes for Texas">texaschip.info</a>. <a href="/sitemap">Site Map</a></p><span>Site by <a href="http://www.a1webconsulting.com/" target="_blank" title="A1 Web Consulting - Makers of insurance websites">A1 Web Consulting</a></span>
+			</div>
+		</div>
+<script type="text/javascript" src="http://www.google-analytics.com/ga.js"></script>
+<script type="text/javascript">var pageTracker = _gat._getTracker("UA-1722428-8");pageTracker._trackPageview();</script>
+</body></html>

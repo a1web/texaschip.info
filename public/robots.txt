@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+Disallow: /assets/
+Sitemap: http://www.texaschip.info/sitemap.xml

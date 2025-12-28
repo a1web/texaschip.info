@@ -1,0 +1,75 @@
+<script type="text/javascript">
+$(document).ready(function() {
+    $("#name").focus();
+    
+    $("#contactform").validate({
+      rules: {
+        name: {
+          required: true,
+          minlength: 2
+        },
+        emailaddress: {
+          required: true,
+          email: true
+        },
+        message: {
+          required: true,
+          minlength: 2
+        }
+      },
+      messages: { 
+            name: "Enter your name.",
+            emailaddress: "Enter your email address.",
+            message: "Enter your message."
+      },
+      errorPlacement: function(error, element) { 
+            error.appendTo( $("#contactform .errorsummary") );
+      }
+    });
+});
+</script>
+<div id="content_container">
+	<div id="content">
+   		<h1>Contact Texas Health Insurance</h1> 
+              <div>			        
+                  <form id="contactform" action=""  method="post">
+                      <div class="errorsummary"><%= $errorsummary %></div>
+                      <div>
+                        <p>
+                          <label for="name">Name: <span class="required">*</span></label>
+                        </p>
+                        <input id="name" name="name" type="text" size="50" value="<%= params['name'] %>" />
+                      </div>
+                      <div>
+                        <p>
+                          <label for="emailaddress">E-Mail: <span class="required">*</span></label>
+                        </p>
+                        <input id="emailaddress" name="emailaddress" type="text" size="50" value="<%= params['emailaddress'] %>" />
+                      </div>
+                      <div>
+                        <p>
+                          <label for="subject">Subject:</label>
+                        </p>
+                        <select id="subject" name="subject">
+                          <option>General</option>
+                          <option>Testimonial</option>
+                        </select>
+                      </div>
+                      <div>
+                        <p>
+                          <label for="message">Message:<span class="required">*</span></label>
+                        </p>
+                        <textarea cols="25" rows="5" name="message" id="message"><%= params['message'] %></textarea>
+                      </div>
+                      <div>
+                        <p>
+                          <input type="submit" value="Send Message" />
+                          <input type="reset" value="Reset" />
+                        </p>
+                        <p class="disclaimer">Notice:  This form sends information by non-encrypted e-mail which is not secure. </p>
+                      </div>
+                    </form>
+                     <br class="clear" />
+                 </div>
+  	</div>
+</div>

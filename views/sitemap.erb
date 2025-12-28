@@ -1,0 +1,36 @@
+<div id="content_container">
+	<div id="content">
+		<h1>Site Map for texaschip.info</h1>
+
+		<div class="list">
+			<h2><a href="/">Texas Health Insurance</a></h2>
+			<ul>
+				<li></li>
+				<li><a href="/about">About Texas Health Insurance</a></li>
+				<li><a href="/contact">Contact Texas Health Insurance</a></li>
+				<li><a href="/faq">Insurance Questions about Texas Health Insurance</a></li>
+				<li><a href="/privacy">Privacy Policy</a></li>
+				<li><a href="/terms">Terms of Use</a></li>
+				<li><a href="/sitemap">Site Map</a></li>
+			</ul>
+		</div>
+		
+		<div class="list">
+			<h2>Health Insurance by Texas City</h2>
+			<ul>
+			<% for city in @cities %>
+			<li><a href="/<%= city[:name].to_seo_url %>-health-insurance" title="Health Insurance <%= city[:name] %>"><%= city[:name] %></a></li> 
+			<% end %>
+			</ul>
+		</div>
+		
+		<div class="list">		
+			<h2>Health Insurance by Texas County</h2>
+			<ul>
+			<% for county in @counties %>
+			<li><a href="/<%= county[:name].to_seo_url %>-county-health-insurance" title="Health Insurance <%= county[:name] %> County"><%= county[:name] %> County</a></li> 
+			<% end %>
+			</ul>
+		</div>
+	</div>
+</div>
