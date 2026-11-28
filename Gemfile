@@ -13,3 +13,8 @@ gem "rake"
 gem "sequel"
 gem "sinatra"
 gem "sqlite3"
+
+group :development, :test do
+  gem "bundler-audit", require: false
+  gem "rubocop", require: false
+end
